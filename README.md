@@ -31,6 +31,7 @@
 * **[Writesonic](https://writesonic.com/)** - AI tool for landing pages, blogs, and ad campaigns.
 * **[Anyword](https://anyword.com/)** - Copywriting with performance prediction for different audiences.
 * **[Hypotenuse AI](https://www.hypotenuse.ai/)** - Focused on e-commerce content and product descriptions.
+* **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Open-Source Projects
 
