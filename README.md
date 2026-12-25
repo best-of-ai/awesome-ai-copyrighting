@@ -62,6 +62,7 @@
 * **[Surfer AI](https://surferseo.com/ai/)** - Combines SEO and AI-generated articles.
 * **[Outranking](https://www.outranking.io/)** - Guided SEO writing workflows.
 * **[NeuronWriter](https://neuronwriter.com/)** - Optimized long-form AI content for SEO.
+* **[RankHound](https://rankhound.ai/)** - SEO automation software built on Google Search Console data that finds winnable keywords, drafts articles in your voice with internal links, and publishes once you approve.
 
 ## Content Repurposing
 
